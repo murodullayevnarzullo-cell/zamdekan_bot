@@ -47,7 +47,6 @@ async def zamdekanga_murojaat_qabul(msg: types.Message, state: FSMContext):
     except Exception as e:
         await msg.answer("Xatolik yuz berdi! Keyinroq urinib ko'ring.")
         await state.finish()
-        raise e
 
 
 @dp.callback_query_handler(lambda call: "cancel:" in call.data)
