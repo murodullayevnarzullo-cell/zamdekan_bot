@@ -38,10 +38,7 @@ async def Elon_yoborish(msg: types.Message, state: FSMContext):
                     await msg.copy_to(chat_id=user['telegram_id'])
                     sent_count += 1
                 except Exception as e:
-                    await bot.send_message(
-                        chat_id=ADMINS[0],
-                        text=f"Xatolik: Foydalanuvchi {user['telegram_id']} ga xabar yuborilmadi.\nSabab: {e}"
-                    )
+                    pass
         await state.finish()
         await msg.answer(f"Xabar muvaffaqiyatli {sent_count}/{len(users)} foydalanuvchiga yuborildi.")
     except Exception as e:
